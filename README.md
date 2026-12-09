@@ -7,6 +7,7 @@
   <br>
 
   <!-- ANIMATED TYPING HEADER -->
+  
   <a href="https://github.com/kashishbharti350">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=560&lines=Kashish+Bharti;ECE+Student+%40+BPIT;Aspiring+Web+Developer;Creative+Technologist;Hackathon+Enthusiast" alt="Typing SVG">
   </a>
