@@ -195,6 +195,7 @@ Fun fact: I love turning creative ideas into real projects!
 
 
 | Project | Description | Technologies |
+
 |---|---|---|
 | [CampusTech](https://github.com/kashishbharti350/CampusTech) | Campus opportunities and student resources platform | HTML, CSS, JS, Node.js, MongoDB |
 | [DinoX](https://github.com/kashishbharti350/dinox) | Dinosaur runner game | C++, Raylib |
