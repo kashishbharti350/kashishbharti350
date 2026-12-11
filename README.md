@@ -58,6 +58,7 @@ Hi, I'm **Kashish Bharti**, an Electronics and Communication Engineering student
 - Goal: Turning innovative ideas into useful products through technology.
 
 - **Technical Society:** Member of Namespace, BPIT.
+- 
 - **Hackathon Achievement:** 3rd Place – Hack the Happiness, DTU Invictus Tech Fest (February 2026).
 - **Hackathon Experience:** Participated in 10+ hackathons, gaining experience in teamwork, ideation, problem-solving and rapid prototyping.
 
