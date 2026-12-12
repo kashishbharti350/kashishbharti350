@@ -21,6 +21,7 @@
   <a href="https://linkedin.com/in/kashish-bharti-bb0007378">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
+  
   <a href="https://kashishbharti350.github.io/portfolio/">
     
     <img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
