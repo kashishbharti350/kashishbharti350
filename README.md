@@ -121,7 +121,6 @@ Fun fact: I love turning creative ideas into real projects!
 <div align="center">
 
 ## `~/` contribution calendar
-
 <!-- 3D contribution calendar -->
 <img src="assets/metrics.isocalendar.svg" width="90%" alt="3D contribution calendar">
 
