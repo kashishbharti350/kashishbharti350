@@ -76,7 +76,6 @@ Hi, I'm **Kashish Bharti**, an Electronics and Communication Engineering student
 Fun fact: I love turning creative ideas into real projects!
 
 ---
-
 <div align="center">
 
 ## `~/` toolbox
