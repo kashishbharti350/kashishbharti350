@@ -190,6 +190,7 @@ Fun fact: I love turning creative ideas into real projects!
       <img src="assets/card-dinox-dark.svg" width="420" alt="DinoX project">
     </picture>
   </a>
+  
 </td>
 </tr>
 </table>
