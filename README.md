@@ -180,6 +180,7 @@ Fun fact: I love turning creative ideas into real projects!
     </picture>
   </a>
 </td>
+  
 <td width="50%">
   <a href="https://github.com/kashishbharti350/dinox">
     <picture>
