@@ -129,7 +129,7 @@ Fun fact: I love turning creative ideas into real projects!
 
 <!-- Animated contribution snake -->
 <picture>
-  
+
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kashishbharti350/kashishbharti350/output/snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kashishbharti350/kashishbharti350/output/snake.svg">
   <img src="https://raw.githubusercontent.com/kashishbharti350/kashishbharti350/output/snake.svg" width="100%" alt="Snake eating the contribution graph">
