@@ -195,7 +195,6 @@ Fun fact: I love turning creative ideas into real projects!
 </td>
 </tr>
 </table>
-
 </div>
 
 
