@@ -77,7 +77,6 @@ Fun fact: I love turning creative ideas into real projects!
 
 ---
 <div align="center">
-
 ## `~/` toolbox
 
 <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react,nodejs,express,mongodb,python,git,github,vscode,figma&perline=7" alt="Kashish's tech stack">
