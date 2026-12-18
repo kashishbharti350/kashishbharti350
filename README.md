@@ -48,6 +48,7 @@
 ```console
 $ cat about.txt
 ```
+
 Hi, I'm **Kashish Bharti**, an Electronics and Communication Engineering student at **BPIT, Delhi**, passionate about building things with technology, code and creativity.
 
 - Currently exploring **Full-Stack Web Development and React.js**
