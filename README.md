@@ -125,7 +125,6 @@ Fun fact: I love turning creative ideas into real projects!
 <img src="assets/metrics.isocalendar.svg" width="90%" alt="3D contribution calendar">
 
 <br><br>
-
 <!-- Animated contribution snake -->
 <picture>
 
