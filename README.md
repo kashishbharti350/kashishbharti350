@@ -13,7 +13,6 @@
   </a>
 
   <br><br>
-
   <!-- SOCIAL LINKS -->
   <a href="https://github.com/kashishbharti350">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
