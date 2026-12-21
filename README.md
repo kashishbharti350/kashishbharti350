@@ -33,7 +33,6 @@
   <a href="https://leetcode.com/u/kasbacodes/" target="_blank">
   <img src="https://img.shields.io/badge/LeetCode-kasbacodes-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
 </a>
-
   <br><br>
 
   <img src="https://komarev.com/ghpvc/?username=kashishbharti350&style=flat&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile views">
