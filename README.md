@@ -1,6 +1,5 @@
 
 <div align="center">
-
   <!-- ANIMATED DOT-MATRIX PORTRAIT -->
   <img src="assets/portrait.svg" width="300" alt="Kashish Bharti - dot matrix portrait">
 
