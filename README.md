@@ -53,7 +53,6 @@ Hi, I'm **Kashish Bharti**, an Electronics and Communication Engineering student
 - **Hackathon Achievement:** 3rd Place – Hack the Happiness, DTU Invictus Tech Fest (February 2026).
 - **Hackathon Experience:** Participated in 10+ hackathons, gaining experience in teamwork, ideation, problem-solving and rapid prototyping.
 
-
 ### Currently Building
 
 - **[CampusTech](https://github.com/kashishbharti350/CampusTech)** – A student-focused platform for discovering campus opportunities, events and resources.
