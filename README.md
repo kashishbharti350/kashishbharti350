@@ -31,7 +31,6 @@
   <img src="https://komarev.com/ghpvc/?username=kashishbharti350&style=flat&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile views">
 
 </div>
-
 ---
 
 ## `~/` whoami
