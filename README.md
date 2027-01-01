@@ -30,7 +30,6 @@
 
 </div>
 ---
-
 ## `~/` whoami
 ```console
 $ cat about.txt
